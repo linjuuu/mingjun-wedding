@@ -1,0 +1,41 @@
+# Effective only when this site is hosted at the domain root.
+# For a subpath deployment, manage the domain-root robots.txt separately.
+
+# Crawling opt-out only; this is not access control.
+# Search crawlers must fetch the HTML to observe its noindex directive.
+# Block image collection separately from Google web search.
+User-agent: Googlebot-Image
+Disallow: /
+
+User-agent: Googlebot
+User-agent: bingbot
+User-agent: Yeti
+Allow: /
+
+# AI crawlers and other bots: do not crawl the invitation.
+User-agent: GPTBot
+User-agent: ChatGPT-User
+User-agent: OAI-SearchBot
+User-agent: Google-Extended
+User-agent: GoogleOther
+User-agent: Anthropic-AI
+User-agent: ClaudeBot
+User-agent: Claude-Web
+User-agent: Claude-SearchBot
+User-agent: Claude-User
+User-agent: CCBot
+User-agent: Bytespider
+User-agent: PerplexityBot
+User-agent: Perplexity-User
+User-agent: Applebot-Extended
+User-agent: Amazonbot
+User-agent: cohere-ai
+User-agent: Diffbot
+User-agent: FacebookBot
+User-agent: meta-externalagent
+User-agent: meta-externalfetcher
+User-agent: ImagesiftBot
+User-agent: Omgilibot
+User-agent: YouBot
+User-agent: *
+Disallow: /

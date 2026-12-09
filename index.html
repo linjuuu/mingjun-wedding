@@ -1,79 +1,58 @@
 <!doctype html>
 <html lang="ko">
   <head>
-    <meta charset="utf-8" />
-    <meta name="viewport" content="width=device-width, initial-scale=1" />
-    <meta name="robots" content="noindex, nofollow" />
+    <meta http-equiv="Content-Security-Policy" content="default-src &#39;none&#39;; script-src &#39;self&#39;; style-src &#39;self&#39; &#39;unsafe-inline&#39; https://fonts.googleapis.com; font-src &#39;self&#39; https://fonts.gstatic.com; img-src &#39;self&#39; data: blob:; connect-src &#39;self&#39;; base-uri &#39;none&#39;; object-src &#39;none&#39;; form-action &#39;none&#39;">
+
+    <meta name="description" content="노준일 · 정승민의 결혼식에 초대합니다. 2027-04-18 12:50, 아르베웨딩 라피네홀.">
+    <meta name="author" content="노준일 · 정승민">
+    <meta property="og:type" content="website">
+    <meta property="og:locale" content="ko_KR">
+    <meta property="og:title" content="밍준 결혼식~">
+    <meta property="og:site_name" content="밍준 결혼식~">
+    <meta property="og:description" content="노준일 · 정승민의 결혼식에 초대합니다. 2027-04-18 12:50, 아르베웨딩 라피네홀.">
+    <meta name="twitter:card" content="summary">
+    <meta name="twitter:title" content="밍준 결혼식~">
+    <meta name="twitter:description" content="노준일 · 정승민의 결혼식에 초대합니다. 2027-04-18 12:50, 아르베웨딩 라피네홀.">
+    <meta property="og:url" content="https://mingjun-wedding.cloud/">
+
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="referrer" content="no-referrer" />
+    <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+
+    <!-- 검색 결과 제외 요청. 검색봇이 이 HTML을 읽을 수 있어야 적용됩니다. -->
+    <meta
+      name="robots"
+      content="noindex, nofollow, noarchive, nosnippet, noimageindex, noai, noimageai"
+    />
+    <meta name="googlebot" content="noindex, nofollow, nosnippet, noimageindex" />
+    <meta name="bingbot" content="noindex, nofollow, noarchive, nosnippet, noimageindex" />
+
+    <!-- display 폰트: 메타보다 먼저 연결해 Cormorant·Noto Serif KR을 최대한 빨리 받기 시작 -->
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      rel="preload"
+      as="style"
+      href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;500;600&family=Noto+Serif+KR:wght@400;500;600&display=block"
+    />
+    <link
+      rel="stylesheet"
+      href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;500;600&family=Noto+Serif+KR:wght@400;500;600&display=block"
+    />
+
+    <link
+      rel="stylesheet"
+      href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500&display=swap"
+    />
+
+    <!-- 제목·설명·공유 메타는 src/constants/config.ts에서 생성됩니다. -->
+    <title>밍준 결혼식~</title>
     <meta name="theme-color" content="#fffcf7" />
-    <meta
-      name="description"
-      content="모바일 청첩장을 준비하고 있습니다. 곧 이곳에서 만나요."
-    />
-    <meta property="og:type" content="website" />
-    <meta property="og:title" content="밍준 결혼식" />
-    <meta
-      property="og:description"
-      content="모바일 청첩장을 준비하고 있습니다. 곧 이곳에서 만나요."
-    />
-    <title>밍준 결혼식 · 청첩장 준비 중</title>
-    <style>
-      * {
-        box-sizing: border-box;
-      }
-      body {
-        margin: 0;
-        min-height: 100svh;
-        display: grid;
-        place-items: center;
-        padding: 32px 24px;
-        background: #fffcf7;
-        color: #27465b;
-        font-family:
-          -apple-system, BlinkMacSystemFont, "Apple SD Gothic Neo",
-          "Malgun Gothic", sans-serif;
-        text-align: center;
-      }
-      main {
-        width: 100%;
-        max-width: 480px;
-      }
-      .label {
-        font-size: 12px;
-        letter-spacing: 0.2em;
-        color: #628296;
-      }
-      h1 {
-        margin: 28px 0 20px;
-        font-size: clamp(28px, 7vw, 40px);
-        font-weight: 500;
-      }
-      .line {
-        width: 36px;
-        height: 1px;
-        margin: 28px auto;
-        background: #b9cbd4;
-      }
-      p {
-        font-size: 16px;
-        line-height: 1.9;
-        word-break: keep-all;
-      }
-      .note {
-        margin-top: 36px;
-        font-size: 13px;
-        color: #73818a;
-      }
-    </style>
+    <script type="module" crossorigin src="/assets/index-D5dt8gkr.js"></script>
+    <link rel="stylesheet" crossorigin href="/assets/index-36T_nQCJ.css">
   </head>
   <body>
-    <main>
-      <p class="label">MINGJUN WEDDING</p>
-      <h1>청첩장을 준비하고 있어요</h1>
-      <div class="line" aria-hidden="true"></div>
-      <p>
-        저희의 새로운 시작을 담은 초대장을<br />곧 이곳에서 전해드리겠습니다.
-      </p>
-      <p class="note">배포 확인: 이 문구가 보이면 수정 내용이 반영된 것입니다.</p>
-    </main>
+    <div id="root"></div>
   </body>
 </html>
